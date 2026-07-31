@@ -63,14 +63,6 @@ I will add projects and showcase my progress as I learn each technology.
 
 ---
 
-## Development Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
-</p>
-
----
-
 ## Learning Journey
 
 ### 2026
