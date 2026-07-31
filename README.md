@@ -1,12 +1,14 @@
+
 <div align="center">
 
 # Hi, I'm Marcel Niemann
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3500&pause=1200&color=00FF99&center=true&vCenter=true&width=650&lines=Software+Developer+in+Training;Building+Modern+Web+Applications;Learning+Angular+%26+TypeScript;Exploring+AI+%26+Automation" alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=28&duration=3500&pause=1200&color=00FF99&center=true&vCenter=true&width=650&lines=Software+Developer+in+Training;Learning+JavaScript;Building+my+first+web+projects;Always+improving" />
 
-### Software Developer in Training from Germany
+### Software Developer in Training | Germany
 
 *Building skills. Creating projects. Improving every day.*
+
 
 </div>
 
@@ -14,105 +16,90 @@
 
 ## About Me
 
-I'm currently retraining as a **Software Developer (Application Development)** with a strong focus on modern web technologies.
+I'm currently retraining as a **Software Developer (Application Development)** in Germany.
 
-I enjoy building clean, maintainable applications while continuously expanding my knowledge in frontend development, backend technologies, AI integration, and automation.
+This GitHub profile documents my learning journey throughout my retraining. Every repository represents another step forward as I build practical experience in modern web development.
 
-This GitHub profile documents my learning journey, personal projects, and everything I build along the way.
+My goal is to become a full-stack developer by continuously learning, building real projects, and improving my skills every day.
 
----
 
-## Current Focus
-
-- Modern Web Development
-- Angular & TypeScript
-- Clean Code & Best Practices
-- AI-assisted Development
-- Building a professional portfolio
 
 ---
 
-## Tech Stack
+## Current Skills
 
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python" />
-</p>
-
-### Frameworks & Backend
+These are the technologies I'm actively working with.
 
 <p>
-<img src="https://skillicons.dev/icons?i=angular,django,firebase,docker,postgres" />
+<img src="https://skillicons.dev/icons?i=html,css,git,github,vscode,figma" />
 </p>
-
-### Development Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
-
-### Currently Exploring
-
-- GitHub Copilot
-- ChatGPT
-- LM Studio
-- Gemini
-- n8n
-- Docker
-- RAG
-- Prompt Engineering
 
 ---
 
-## GitHub Stats
+## Currently Learning
 
-<div align="center">
+At the moment I'm focusing on:
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=marcimotoo&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+<p>
+<img src="https://skillicons.dev/icons?i=js" />
+</p>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcimotoo&layout=compact&theme=github_dark&hide_border=true" />
+- JavaScript fundamentals
+- DOM manipulation
+- Functions & Events
+- Modern development workflow with Git & GitHub
 
-</div>
+---
 
-<div align="center">
+## Next on My Journey
 
-<img src="https://streak-stats.demolab.com?user=marcimotoo&theme=github-dark&hide_border=true" />
+These are upcoming topics during my retraining.
 
-</div>
+<p>
+<img src="https://skillicons.dev/icons?i=ts,angular,python,django,docker,firebase,postgres,redis" />
+</p>
+
+I will add projects and showcase my progress as I learn each technology.
+
+---
+
+## Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+</p>
 
 ---
 
 ## Learning Journey
 
-**2026**
+### 2026
 
 - Started my retraining as a Software Developer
-- Learning modern web development
-- Building my first portfolio projects
-- Exploring AI-powered software development
+- Learning HTML, CSS and JavaScript
+- Building my first web applications
+- Improving my Git & GitHub workflow
+- Beginning to build my personal portfolio
 
 ---
 
-## Goals
+## Current Goal
 
-- Build high-quality full-stack applications
-- Master Angular and TypeScript
-- Learn scalable software architecture
-- Integrate AI into modern web applications
-- Contribute to Open Source
+Build a strong foundation in web development by creating clean, well-structured projects while continuously expanding my knowledge.
 
 ---
 
-## Featured Projects
+## Projects
 
-Projects will be added as they are completed during my retraining.
+Portfolio projects will be added here as they are completed during my retraining.
 
 ---
 
 <div align="center">
 
-### Code • Create • Game • Improve
+### Thanks for visiting my profile!
+
+*"Code • Create • Game • Improve"*
 
 </div>
-```
+
